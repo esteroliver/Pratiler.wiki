@@ -1,3 +1,20 @@
+# Prioridade dos Casos de Uso
+<img width="409" height="249" alt="prioridade-cdus" src="https://github.com/user-attachments/assets/34a2a20f-0e90-4eff-ac67-1b8cc7d4c0fe" />
+
+# Diagrama de Casos de Uso
+<img width="800" height="645" alt="diagrama-cdus" src="https://github.com/user-attachments/assets/e7f0249c-6aac-4e75-a589-b32ed6b08539" />
+
+# Detalhamento dos Casos de Uso
+1. [Cadastrar leitor](url)
+2. [Autenticar leitor](url)
+3. [Gerenciar estantes](url)
+4. [Progredir em leitura](url)
+5. [Avaliar leitura](url)
+6. [Buscar livros](url)
+7. [Detalhamento do livro](url)
+8. [Gerenciar meu perfil](url)
+9. [Acompanhar jornada](url)
+
 # 1. Cadastrar leitor
 ### Requisito
 * RF01 - Cadastrar leitor
