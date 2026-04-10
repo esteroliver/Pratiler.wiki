@@ -1,1 +1,1 @@
-Welcome to the Pratiler wiki!
+* [Documento de requisitos](https://github.com/esteroliver/Pratiler/wiki/Documento-de-requisitos)
