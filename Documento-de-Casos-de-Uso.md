@@ -2,7 +2,7 @@
 <img width="409" height="249" alt="prioridade-cdus" src="https://github.com/user-attachments/assets/34a2a20f-0e90-4eff-ac67-1b8cc7d4c0fe" />
 
 # Diagrama de Casos de Uso
-<img width="800" height="645" alt="diagrama-cdus" src="https://github.com/user-attachments/assets/e7f0249c-6aac-4e75-a589-b32ed6b08539" />
+<img width="800" height="645" alt="image" src="https://github.com/user-attachments/assets/c37e4e2b-8b81-4543-9837-41e266185c3d" />
 
 # Detalhamento dos Casos de Uso
 1. [Cadastrar leitor](url)
