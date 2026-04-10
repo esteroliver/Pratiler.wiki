@@ -78,6 +78,7 @@ Ponto de extensão com "Buscar livros"
 # 9. Acompanhar jornada
 ### Requisitos
 * RF16 - Registrar Jornada Literária
+* RF20 - Exibir Jornada Literária
 
 
 
