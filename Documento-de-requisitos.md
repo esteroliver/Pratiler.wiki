@@ -14,9 +14,9 @@
 | RF11 | Detalhamento do livro | Deve ser possível que o sistema detalhe as informações de um livro e da leitura realizada, exibindo os dados do livro, se ele está em alguma estante e em qual estante ele está, e o progresso que o leitor teve com esse livro, se existir |<kbd>Alta</kbd> | Leitor |
 | RF12 | Adicionar progresso | Deve ser possível que o leitor possa adicionar progresso aos livros que estão na estante "lendo" ou "desejo ler". No progresso, o leitor põe o número da página em que ele parou a leitura, precisando ser maior que 0 e maior que a página final do último progresso criado, e um comentário (opcional) no qual ele diz o que está achando da leitura | <kbd>Alta</kbd> | Leitor |
 | RF13 | Editar progresso | Deve ser possível que o leitor possa editar o progresso cadastrado. Caso ele deseje editar o número de páginas lidas, isso só poderá ser feito no progresso mais recente; nos demais, será possível editar apenas o comentário | <kbd>Baixa</kbd> | Leitor |
-| RF | Realizar avaliação | | | |
-| RF | Apagar avaliação | | | |
-| RF | Pesquisar livro | | | |
-| RF | Registrar Jornada Literária | | | |
+| RF14 | Realizar avaliação | Deve ser possível que o leitor possa adicionar uma avaliação ao livro que tenha sido lido por completo. Na avaliação, o leitor adiciona uma nota (de 1 a 5 estrelas) e um comentário do que achou do livro (opcional) | <kbd>Baixa</kbd> | Leitor |
+| RF15 | Editar avaliação | Deve ser possível que o leitor possa editar uma avaliação que ele tenha feito, podendo editar sua nota e seu comentário | <kbd>Baixa</kbd> | Leitor |
+| RF16 | Pesquisar livro | Deve ser possível que o leitor possa realizar uma pesquisa de qual livro deseja ler, por meio de uma barra de pesquisa. A pesquisa do livro deve estar integrada com os livros da API externa do Google Books | <kbd>Alta</kbd> | Leitor |
+| RF17 | Registrar Jornada Literária | Deve ser possível que o sistema registre a jornada literária do leitor de forma automática, salvando a quantidade de dias seguidos que o leitor realizou uma leitura | <kbd>Baixa</kbd> | Sistema |
 | RF | Editar perfil | | | |
 | RF | Deletar perfil | | | |
