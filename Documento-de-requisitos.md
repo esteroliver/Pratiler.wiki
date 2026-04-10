@@ -1,8 +1,8 @@
 # Requisitos Funcionais
 | Código | Nome | Descrição | Prioridade | Autor(es) |
 |-|-|-|-|-|
-| RF01 | Cadastro de leitor | Deve ser possível que o sistema permita o cadastro de novos leitores para que possam acessar o sistema, desde que o e-mail do usuário que estiver se cadastrando não tenha sido previamente cadastrado no sistema | <kbd>Alta</kbd> | Visitante |
-| RF02 | Autenticação | Deve ser possível que usuários cadastrados no sistema possam realizar autenticação para acessar as demais funcionalidades da aplicação | <kbd>Alta</kbd> | Leitor |
+| RF01 | Cadastrar leitor | Deve ser possível que o sistema permita o cadastro de novos leitores para que possam acessar o sistema, desde que o e-mail do usuário que estiver se cadastrando não tenha sido previamente cadastrado no sistema | <kbd>Alta</kbd> | Visitante |
+| RF02 | Autenticar usuário | Deve ser possível que usuários cadastrados no sistema possam realizar autenticação para acessar as demais funcionalidades da aplicação | <kbd>Alta</kbd> | Leitor |
 | RF03 | Adicionar livro à estante | Deve ser possível que o leitor possa adicionar livros às suas estantes, para que ele possa organizar suas leituras | <kbd>Alta</kbd> | Leitor |
 | RF04 | Estantes do leitor | Deve ser possível que o leitor tenha 4 tipos de estantes às quais ele possa adicionar livros, sendo elas: lendo, desejo ler, lidos e pausados | <kbd>Alta</kbd> | Leitor |
 | RF05 | Estante "desejo ler" | Deve ser possível que na estante "desejo ler" haja apenas livros nos quais o leitor ainda não teve nenhum progresso | <kbd>Média</kbd> | Leitor |
@@ -15,4 +15,8 @@
 | RF12 | Adicionar progresso | Deve ser possível que o leitor possa adicionar progresso aos livros que estão na estante "lendo" ou "desejo ler". No progresso, o leitor põe o número da página em que ele parou a leitura, precisando ser maior que 0 e maior que a página final do último progresso criado, e um comentário (opcional) no qual ele diz o que está achando da leitura | <kbd>Alta</kbd> | Leitor |
 | RF13 | Editar progresso | Deve ser possível que o leitor possa editar o progresso cadastrado. Caso ele deseje editar o número de páginas lidas, isso só poderá ser feito no progresso mais recente; nos demais, será possível editar apenas o comentário | <kbd>Baixa</kbd> | Leitor |
 | RF | Realizar avaliação | | | |
+| RF | Apagar avaliação | | | |
 | RF | Pesquisar livro | | | |
+| RF | Registrar Jornada Literária | | | |
+| RF | Editar perfil | | | |
+| RF | Deletar perfil | | | |
