@@ -28,6 +28,39 @@ Ponto de extensão com "Buscar livros"
 ### Requisitos
 * RF11 - Adicionar progresso
 * RF12 - Editar progresso
-* RF19 - Editar status de livro
+
+***
+
+# 5. Avaliar leitura
+### Requisitos
+* RF13 - Realizar avaliação
+* RF14 - Editar avaliação
+
+***
+
+# 6. Buscar livros
+### Requisitos
+* RF15 - Pesquisar livro
+
+***
+
+# 7. Detalhamento do livro
+### Requisitos
+* RF10 - Detalhamento do livro
+* RF19 - Editar status do livro
+
+***
+
+# 8. Gerenciar meu perfil
+### Requisitos
+* RF17 - Editar perfil
+* RF18 - Deletar perfil
+
+***
+
+# 9. Acompanhar jornada
+### Requisitos
+* RF16 - Registrar Jornada Literária
+
 
 
