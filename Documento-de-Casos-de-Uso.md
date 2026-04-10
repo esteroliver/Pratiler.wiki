@@ -7,7 +7,7 @@
 # Detalhamento dos Casos de Uso
 1. [Cadastrar leitor](url)
 2. [Autenticar leitor](url)
-3. [Gerenciar estantes](url)
+3. [Organizar leituras](url)
 4. [Progredir em leitura](url)
 5. [Avaliar leitura](url)
 6. [Buscar livros](url)
@@ -27,7 +27,7 @@
 
 ***
 
-# 3. Gerenciar estantes
+# 3. Organizar leituras
 ### Requisitos
 * RF03 - Adicionar livro à estante
 * RF04 - Estantes do leitor
