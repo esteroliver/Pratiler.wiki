@@ -15,8 +15,9 @@
 | RF12 | Editar progresso | Deve ser possível que o leitor possa editar o progresso cadastrado. Caso ele deseje editar o número de páginas lidas, isso só poderá ser feito no progresso mais recente; nos demais, será possível editar apenas o comentário | <kbd>Baixa</kbd> | Leitor |
 | RF13 | Realizar avaliação | Deve ser possível que o leitor possa adicionar uma avaliação à livros da estante "lidos". Na avaliação, o leitor adiciona uma nota (de 1 a 5 estrelas) e um comentário do que achou do livro (opcional) | <kbd>Baixa</kbd> | Leitor |
 | RF14 | Editar avaliação | Deve ser possível que o leitor possa editar uma avaliação que ele tenha feito, podendo editar sua nota e seu comentário | <kbd>Baixa</kbd> | Leitor |
-| RF15 | Pesquisar livro | Deve ser possível que o leitor possa realizar uma pesquisa de qual livro deseja ler, por meio de uma barra de pesquisa. A pesquisa do livro deve estar integrada com os livros da API externa do Google Books | <kbd>Alta</kbd> | Leitor |
+| RF15 | Pesquisar livro | Deve ser possível que o leitor possa realizar uma pesquisa de qual livro deseja ler, por meio de uma barra de pesquisa. A pesquisa do livro deve estar integrada com os livros da API externa do Google Books | <kbd>Média</kbd> | Leitor |
 | RF16 | Registrar Jornada Literária | Deve ser possível que o sistema registre a jornada literária do leitor de forma automática, salvando a quantidade de dias seguidos que o leitor realizou uma leitura | <kbd>Baixa</kbd> | Sistema |
 | RF17 | Editar perfil | | <kbd>Baixa</kbd> | Leitor |
 | RF18 | Deletar perfil | | <kbd>Baixa</kbd> | Leitor |
 | RF19 | Editar status do livro | Deve ser possível que o leitor possa editar os status do seu livro, que podem ser: desejo ler, lendo, lido e pausado | <kbd>Alta</kbd> | Leitor |
+| RF20 | Exibir Jornada Literária | Deve ser possível que o sistema exiba para o leitor sua jornada literária | <kbd>Baixa</kbd> | Sistema |
